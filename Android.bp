@@ -80,6 +80,7 @@ cc_library {
         "//external/squashfs-tools/squashfs-tools:__subpackages__",
         "//external/stg:__subpackages__",
         "//frameworks/base/ravenwood/libs/perfetto:__subpackages__",
+        "//frameworks/base/services:__subpackages__",
         "//frameworks/libs/binary_translation/tools:__subpackages__",
         "//frameworks/native/libs/protolog:__subpackages__",
         "//packages/modules/adb:__subpackages__",
